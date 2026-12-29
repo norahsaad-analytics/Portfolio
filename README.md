@@ -1,4 +1,4 @@
-# Noura Saad — Professional Portfolio
+# Norah Saad — Professional Portfolio
 
 A professional portfolio for Data Analytics, Business Intelligence, Data Quality, and AI-enabled business applications.
 
