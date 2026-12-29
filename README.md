@@ -21,9 +21,3 @@ https://norahsaad-analytics.github.io/Portfolio/
 - Professional experience
 - Education and certifications
 - Contact links
-
-## Deployment
-
-In GitHub, open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then save. GitHub Pages will publish the site from the repository root.
-
-Project descriptions and links should be kept aligned with the latest verified project details.
