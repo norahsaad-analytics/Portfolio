@@ -134,6 +134,63 @@
       .cinema-summary-action{grid-column:1;grid-row:3;width:100%}
     }
 
+    /* Final layout override for all four project cards */
+    #projects .project-grid{
+      display:grid !important;
+      row-gap:14px !important;
+    }
+    #projects .project-grid > article.project{
+      margin:0 0 14px !important;
+    }
+    #projects .cinema-project-summary{
+      display:grid !important;
+      grid-template-columns:minmax(0,1fr) minmax(190px,260px) !important;
+      grid-template-rows:auto auto !important;
+      grid-template-areas:"meta meta" "title action" !important;
+      align-items:center !important;
+      justify-items:stretch !important;
+      column-gap:22px !important;
+      row-gap:8px !important;
+      padding:18px 22px !important;
+      text-align:left !important;
+    }
+    #projects .cinema-project-summary > .project-top{
+      grid-area:meta !important;
+      display:flex !important;
+      flex-direction:row !important;
+      justify-content:flex-start !important;
+      align-items:center !important;
+      gap:8px 18px !important;
+      margin:0 !important;
+      width:100% !important;
+    }
+    #projects .cinema-project-summary > .cinema-summary-title{
+      grid-area:title !important;
+      display:block !important;
+      align-self:center !important;
+      margin:0 !important;
+      min-width:0 !important;
+      text-align:left !important;
+      font-size:clamp(18px,2vw,24px) !important;
+      line-height:1.35 !important;
+    }
+    #projects .cinema-project-summary > .cinema-summary-action{
+      grid-area:action !important;
+      display:flex !important;
+      align-items:center !important;
+      justify-content:space-between !important;
+      width:100% !important;
+      margin:0 !important;
+    }
+    @media(max-width:650px){
+      #projects .cinema-project-summary{
+        grid-template-columns:minmax(0,1fr) !important;
+        grid-template-rows:auto auto auto !important;
+        grid-template-areas:"meta" "title" "action" !important;
+        row-gap:9px !important;
+      }
+    }
+
   </style>
 </head>
 <body>
