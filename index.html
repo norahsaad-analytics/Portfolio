@@ -12,6 +12,26 @@
     @media(max-width:760px){.wrap{width:min(100% - 32px,var(--max))}.topbar{height:auto;padding:18px 0;align-items:flex-start}.topbar nav{gap:12px;flex-wrap:wrap;justify-content:flex-end;font-size:11px}.hero{padding:72px 0 60px;grid-template-columns:1fr;gap:32px}.hero-card{max-width:420px}.section-head,.contact{align-items:flex-start;flex-direction:column}.about-grid,.projects,.feature{grid-template-columns:1fr}.timeline{grid-template-columns:1fr;gap:5px}section{padding:55px 0}.hero h1{font-size:48px}}
     @media(max-width:460px){.brand{font-size:11px}nav a:not(.nav-cta){display:none}.hero h1{font-size:42px}.lead{font-size:15px}.contact{padding:23px}}
   .project-video{display:block!important;width:320px!important;max-width:100%!important;height:180px!important;max-height:180px!important;object-fit:contain!important;margin-top:1rem;border-radius:12px;background:#080d16}
+  
+    /* Cinema project: written analysis on the left, readable PDF on the right */
+    .cinema-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start;margin-top:22px}
+    .cinema-report,.cinema-pdf-panel{min-width:0;background:#172431;border:1px solid var(--line);border-radius:12px;padding:22px}
+    .cinema-report h3{font-size:clamp(20px,2vw,26px);line-height:1.35;margin:0 0 14px}
+    .cinema-intro,.cinema-report-body p,.cinema-report-body li{color:var(--muted);font-size:14px;line-height:1.85}
+    .cinema-report .tags{margin:18px 0 22px}
+    .cinema-report-body{border-top:1px solid var(--line);padding-top:12px}
+    .cinema-report-body h4{font-size:14px;color:var(--accent);margin:20px 0 7px}
+    .cinema-report-body p{margin:6px 0}
+    .cinema-report-body ul{padding-left:20px;margin:5px 0 12px}
+    .cinema-report-body strong{color:var(--text)}
+    .cinema-view-button{display:inline-flex;align-items:center;gap:16px;margin-top:22px;padding:12px 18px;border-radius:8px;background:var(--accent);color:#10202a;font-size:13px;font-weight:800}
+    .cinema-view-button span{font-size:17px}
+    .cinema-pdf-heading{display:flex;justify-content:space-between;gap:12px;color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.13em;margin-bottom:14px}
+    .cinema-pdf-panel iframe{display:block;width:100%;height:760px;border:1px solid var(--line);border-radius:8px;background:#fff}
+    .cinema-pdf-panel>a{display:inline-block;color:var(--accent);font-size:12px;font-weight:700;margin-top:12px}
+    @media(max-width:850px){.cinema-split{grid-template-columns:1fr}.cinema-pdf-panel iframe{height:620px}}
+    @media(max-width:520px){.cinema-report,.cinema-pdf-panel{padding:16px}.cinema-pdf-panel iframe{height:480px}.cinema-pdf-heading{font-size:9px}}
+
   </style>
 </head>
 <body>
