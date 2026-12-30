@@ -52,6 +52,17 @@
     .cinema-project-toggle[open] .toggle-icon{transform:rotate(45deg)}
     .cinema-project-toggle>.cinema-split{margin-top:18px}
 
+  
+    .cinema-project-summary{display:grid;grid-template-columns:1fr auto;gap:10px 22px;align-items:center;list-style:none;cursor:pointer;padding:20px 22px}
+    .cinema-project-summary::-webkit-details-marker{display:none}
+    .cinema-project-summary .project-top{grid-column:1/-1;margin:0}
+    .cinema-summary-title{grid-column:1;display:block;font-size:clamp(18px,2vw,24px);font-weight:800;line-height:1.35;color:var(--text)}
+    .cinema-summary-action{grid-column:2;grid-row:2;display:inline-flex;align-items:center;gap:16px;justify-content:space-between;min-width:190px;padding:14px 18px;border-radius:8px;background:#243946;border:1px solid #55746f;color:#eef2f3;font-weight:800}
+    .cinema-summary-action .toggle-icon{font-size:21px;color:var(--accent);transition:transform .2s ease}
+    .cinema-project-toggle[open] .cinema-summary-action .toggle-icon{transform:rotate(45deg)}
+    .cinema-project-toggle>.cinema-split{margin-top:0}
+    @media(max-width:650px){.cinema-project-summary{grid-template-columns:1fr}.cinema-summary-action{grid-column:1;grid-row:auto;width:100%;box-sizing:border-box}}
+
   </style>
 </head>
 <body>
@@ -88,55 +99,54 @@
     <div class="section-head"><div><div class="kicker">01 / ABOUT</div><h2>Analytical thinking. Practical outcomes.</h2></div><p>A blend of hands-on data experience, analytical projects and an interest in building useful technology for business teams.</p></div>
     <div class="about-grid">
       <p class="about-copy">My experience includes structuring and reviewing data, improving consistency and supporting reliable database records. Alongside that work, I build analytical projects using SQL, Python and BI tools, with a growing focus on AI-powered business applications and data integration.</p>
-      <div class="skill-list"><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Pyth<article class="project project-cinema" style="display:block !important;width:100% !important;max-width:none !important;min-width:0 !important;">
-  <div class="project-top"><span class="project-no">PROJECT 01</span><span class="project-type">Market analysis · Power BI</span></div>
-  <details class="cinema-project-toggle">
-    <summary><span>View the project</span><span class="toggle-icon" aria-hidden="true">＋</span></summary>
-    <div class="cinema-split">
-    <section class="cinema-report">
-      <h3>Saudi Arabia Cinema Market &amp; Trends Analysis (2020–2025)</h3>
-      <p class="cinema-intro">This report provides a comprehensive analysis of Saudi Arabia’s cinema market from 2020 to 2025, focusing on revenue growth, consumer behavior, movie genre preferences, pricing trends, and box office performance. The insights are derived from interactive dashboard visualizations and official box office data.</p>
-      <div class="tags"><span>Power BI</span><span>Market Research</span><span>Trend Analysis</span><span>Saudi Open Data Portal</span></div>
-      <div class="cinema-report-body">
-        <h4>Total Revenues &amp; Market Growth</h4>
-        <ul><li>Cinema revenues reached <strong>SAR 5 billion</strong> over five years.</li><li>More than <strong>96 million tickets</strong> were sold.</li><li>The number of cinema screens exceeded <strong>3,000 nationwide</strong>.</li></ul>
-        <h4>Genre Preferences (2025)</h4>
-        <ul><li>Action: <strong>32.34%</strong> of total revenues.</li><li>Comedy: <strong>25.81%</strong>.</li><li>Horror: <strong>12.1%</strong>.</li></ul>
-        <p>These genres consistently attracted the highest attendance and revenue.</p>
-        <h4>Seasonality &amp; Monthly Trends</h4>
-        <p>Significant drop in March due to Ramadan. Strong revenue peaks in June and July during summer vacation.</p>
-        <h4>Weekly Ticket Pricing Behavior</h4>
-        <p>Prices remained stable throughout the week. Saturday recorded the highest average ticket price, while Monday had the lowest due to discounts and promotional offers.</p>
-        <h4>Top 10 Box Office Movies (2025)</h4>
-        <ul><li>American films: <strong>4 titles</strong>.</li><li>Saudi films: <strong>3 titles</strong>.</li><li>Egyptian films: <strong>2 titles</strong>.</li><li>Japanese films: <strong>1 title</strong>.</li></ul>
-        <p>This distribution highlights the rising presence of Saudi cinema in the regional market.</p>
-        <h4>Investment Growth Indicators</h4>
-        <p>2025 showed strong recovery and revenue increase compared to 2024. Revenues exceeded <strong>SAR 122 million</strong>, confirming the sector’s continued expansion and rising consumer demand.</p>
-      </div>
-    </section>
-    <section class="cinema-pdf-panel">
-      <div class="cinema-pdf-heading"><span>PROJECT REPORT</span><span>PDF · 3 PAGES</span></div>
-      <iframe src="reports/ksa-cinema-market-analysis.pdf.pdf" title="Saudi Cinema Market Analysis report" loading="lazy"></iframe>
-      <a href="reports/ksa-cinema-market-analysis.pdf.pdf" target="_blank" rel="noopener">Open PDF in a new tab ↗</a>
-    </section>
+      <div class="skill-list"><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Python</span></div>
     </div>
-  </details>
-</article>se compared to 2024. Revenues exceeded <strong>SAR 122 million</strong>, confirming the sector’s continued expansion and rising consumer demand.</p>
-      </div>
-    </section>
-    <section class="cinema-pdf-panel">
-      <div class="cinema-pdf-heading"><span>PROJECT REPORT</span><span>PDF · 3 PAGES</span></div>
-      <details class="cinema-report-toggle">
-        <summary><span>View the project</span><span class="toggle-icon" aria-hidden="true">＋</span></summary>
-        <iframe src="reports/ksa-cinema-market-analysis.pdf.pdf" title="Saudi Cinema Market Analysis report" loading="lazy"></iframe>
-        <a href="reports/ksa-cinema-market-analysis.pdf.pdf" target="_blank" rel="noopener">Open PDF in a new tab ↗</a>
-      </details>
-    </section>
-  </div>
-</article>
-      <article class="project" style="display:block !important;width:100% !important;max-width:none !important;min-width:0 !important;"><div class="project-top"><span class="project-no">PROJECT 02</span><span class="project-type">Tourism analytics · Power BI</span></div><h3>Performance and Tourism Behavior Report for Al-Madinah Region (2015–2025)</h3><p>Eleven-year regional analysis of tourism activity across Madinah, AlUla and Yanbu, covering visitor patterns, spending, accommodation, inbound and domestic tourism, seasonality and demographic behavior.</p><div class="tags"><span>Power BI</span><span>Tourism Analytics</span><span>Regional Analysis</span><span>Saudi Open Data Portal</span></div><details class="report-viewer"><summary style="display:inline-flex;align-items:center;gap:10px;cursor:pointer;background:#243946;border:1px solid #55746f;border-radius:8px;padding:11px 16px;color:#eef2f3;font-weight:700;list-style:none;margin:8px 0 14px;">Read project report (PDF) <span style="color:#9bc7b8;">＋</span></summary><iframe src="reports/al-madinah-tourism-performance.pdf" title="Al-Madinah Tourism Performance report" loading="lazy" style="display:block !important;width:100% !important;max-width:100% !important;height:820px !important;min-height:820px !important;border:1px solid rgba(210,225,232,.2);border-radius:12px;background:#fff;margin:12px 0;"></iframe><a href="reports/al-madinah-tourism-performance.pdf" target="_blank" rel="noopener">Open PDF in a new tab</a></details></article>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">02 / SELECTED WORK</div><h2>Projects &amp; case studies.</h2></div><p>Business-focused analysis, dashboards and practical data applications.</p></div>
+    <div class="project-grid">
+      <article class="project project-cinema">
+        <details class="cinema-project-toggle">
+          <summary class="cinema-project-summary">
+            <span class="project-top"><span class="project-no">PROJECT 01</span><span class="project-type">Market analysis · Power BI</span></span>
+            <span class="cinema-summary-title">Saudi Arabia Cinema Market &amp; Trends Analysis (2020–2025)</span>
+            <span class="cinema-summary-action">View the project <span class="toggle-icon" aria-hidden="true">＋</span></span>
+          </summary>
+          <div class="cinema-split">
+            <section class="cinema-report">
+              <h3>Saudi Arabia Cinema Market &amp; Trends Analysis (2020–2025)</h3>
+              <p class="cinema-intro">This report provides a comprehensive analysis of Saudi Arabia’s cinema market from 2020 to 2025, focusing on revenue growth, consumer behavior, movie genre preferences, pricing trends, and box office performance. The insights are derived from interactive dashboard visualizations and official box office data.</p>
+              <div class="tags"><span>Power BI</span><span>Market Research</span><span>Trend Analysis</span><span>Saudi Open Data Portal</span></div>
+              <div class="cinema-report-body">
+                <h4>Total Revenues &amp; Market Growth</h4>
+                <ul><li>Cinema revenues reached <strong>SAR 5 billion</strong> over five years.</li><li>More than <strong>96 million tickets</strong> were sold.</li><li>The number of cinema screens exceeded <strong>3,000 nationwide</strong>.</li></ul>
+                <h4>Genre Preferences (2025)</h4>
+                <ul><li>Action: <strong>32.34%</strong> of total revenues.</li><li>Comedy: <strong>25.81%</strong>.</li><li>Horror: <strong>12.1%</strong>.</li></ul>
+                <p>These genres consistently attracted the highest attendance and revenue.</p>
+                <h4>Seasonality &amp; Monthly Trends</h4>
+                <p>Significant drop in March due to Ramadan. Strong revenue peaks in June and July during summer vacation.</p>
+                <h4>Weekly Ticket Pricing Behavior</h4>
+                <p>Prices remained stable throughout the week. Saturday recorded the highest average ticket price, while Monday had the lowest due to discounts and promotional offers.</p>
+                <h4>Top 10 Box Office Movies (2025)</h4>
+                <ul><li>American films: <strong>4 titles</strong>.</li><li>Saudi films: <strong>3 titles</strong>.</li><li>Egyptian films: <strong>2 titles</strong>.</li><li>Japanese films: <strong>1 title</strong>.</li></ul>
+                <p>This distribution highlights the rising presence of Saudi cinema in the regional market.</p>
+                <h4>Investment Growth Indicators</h4>
+                <p>2025 showed strong recovery and revenue increase compared to 2024. Revenues exceeded <strong>SAR 122 million</strong>, confirming the sector’s continued expansion and rising consumer demand.</p>
+              </div>
+            </section>
+            <section class="cinema-pdf-panel">
+              <div class="cinema-pdf-heading"><span>PROJECT REPORT</span><span>PDF · 3 PAGES</span></div>
+              <iframe src="reports/ksa-cinema-market-analysis.pdf.pdf" title="Saudi Cinema Market Analysis report" loading="lazy"></iframe>
+              <a href="reports/ksa-cinema-market-analysis.pdf.pdf" target="_blank" rel="noopener">Open PDF in a new tab ↗</a>
+            </section>
+          </div>
+        </details>
+      </article>
       <article class="project" style="display:block !important;width:100% !important;max-width:none !important;min-width:0 !important;"><div class="project-top"><span class="project-no">PROJECT 03</span><span class="project-type">Real estate · Power BI</span></div><h3>Al-Madinah Al-Munawwarah Real Estate Market Analysis (2024–2026)</h3><p>Market analysis of 13.72K transactions and SAR 19.81B in sales, including property-type distribution, neighborhood performance, rental contracts and price-per-square-meter trends.</p><div class="tags"><span>Power BI</span><span>Real Estate Analytics</span><span>Market Analysis</span><span>Saudi Open Data Portal</span></div><details class="report-viewer"><summary style="display:inline-flex;align-items:center;gap:10px;cursor:pointer;background:#243946;border:1px solid #55746f;border-radius:8px;padding:11px 16px;color:#eef2f3;font-weight:700;list-style:none;margin:8px 0 14px;">Read project report (PDF) <span style="color:#9bc7b8;">＋</span></summary><iframe src="reports/al-madinah-real-estate-market.pdf.pdf" title="Al-Madinah Real Estate Market report" loading="lazy" style="display:block !important;width:100% !important;max-width:100% !important;height:820px !important;min-height:820px !important;border:1px solid rgba(210,225,232,.2);border-radius:12px;background:#fff;margin:12px 0;"></iframe><a href="reports/al-madinah-real-estate-market.pdf.pdf" target="_blank" rel="noopener">Open PDF in a new tab</a></details></article>
       <article class="project" style="display:block !important;width:100% !important;max-width:none !important;min-width:0 !important;"><div class="project-top"><span class="project-no">PROJECT 04</span><span class="project-type">Business intelligence · Tableau</span></div><h3>Sales, Refund Losses &amp; Customer Retention</h3><p>Executive Tableau dashboard using a training dataset from the Mayerfeld practicum. It examines sales performance, refund losses and customer retention across 10,000 customers from 2018–2024. Refund losses total $856.18K (8.1%); logistics and product issues account for 75.7% of losses.</p><div class="tags"><span>Tableau</span><span>Customer Analytics</span><span>Sales Analysis</span><span>Mayerfeld Training Dataset</span></div><details class="report-viewer"><summary style="display:inline-flex;align-items:center;gap:10px;cursor:pointer;background:#243946;border:1px solid #55746f;border-radius:8px;padding:11px 16px;color:#eef2f3;font-weight:700;list-style:none;margin:8px 0 14px;">View dashboard preview <span style="color:#9bc7b8;">＋</span></summary><img class="dashboard-preview" src="reports/Refund%20Losses%20by%20Country%20%26%20Reason.png" alt="Sales, Refund Losses and Customer Retention Tableau dashboard" style="display:block;width:100%;max-width:760px;height:420px;max-height:420px;object-fit:contain;object-position:left center;margin:16px 0;background:#fff;border:1px solid rgba(190,208,224,.13);border-radius:12px;"/><p class="small-note">Dashboard preview image.</p></details></article>
+    </div>
+    
     </div>
     <p class="small-note">Projects 01–03 use Power BI and official Saudi open-government data. Project 04 uses Tableau and a training dataset provided through the Mayerfeld practicum.</p>
   </div></section>
