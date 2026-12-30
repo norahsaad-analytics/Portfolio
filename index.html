@@ -53,12 +53,19 @@
     .cinema-project-toggle>.cinema-split{margin-top:18px}
 
   
+    /* Project card hierarchy: metadata above, title and action below. */
+    .project-grid{
+      row-gap:16px;
+    }
+    .project-grid > .project{
+      margin:0;
+    }
     .cinema-project-summary{
       display:grid;
       grid-template-columns:minmax(0,1fr) 190px;
       grid-template-rows:auto auto;
-      column-gap:24px;
-      row-gap:10px;
+      column-gap:22px;
+      row-gap:12px;
       align-items:center;
       list-style:none;
       cursor:pointer;
@@ -66,13 +73,13 @@
     }
     .cinema-project-summary::-webkit-details-marker{display:none}
     .cinema-project-summary .project-top{
-      grid-column:1;
+      grid-column:1 / -1;
       grid-row:1;
       display:flex;
       flex-wrap:wrap;
       justify-content:flex-start;
       align-items:center;
-      gap:6px 22px;
+      gap:6px 18px;
       width:100%;
       min-width:0;
       margin:0;
@@ -98,7 +105,7 @@
     }
     .cinema-summary-action{
       grid-column:2;
-      grid-row:1 / span 2;
+      grid-row:2;
       align-self:center;
       display:inline-flex;
       align-items:center;
