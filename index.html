@@ -195,6 +195,19 @@
     .experience-tasks li{padding:3px 0 3px 3px}
     .contact-actions{margin-top:0;display:flex;gap:10px;flex-wrap:wrap}
 
+
+    /* About section alignment: keep the skills beside the short positioning statement. */
+    .about-section-head{align-items:start}
+    .about-head-side{width:min(100%,440px);display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+    .about-head-side>p{max-width:440px;color:var(--muted);font-size:13px;margin:0}
+    .about-head-side .skill-list{width:100%;display:flex;flex-wrap:wrap;gap:9px;align-content:start}
+    .about-grid{display:block;margin-top:22px}
+    .about-grid .about-copy{max-width:760px;margin:0}
+    @media(max-width:760px){
+      .about-section-head{display:grid;grid-template-columns:1fr;gap:18px}
+      .about-head-side{width:100%;gap:14px}
+      .about-grid{margin-top:22px}
+    }
   </style>
 </head>
 <body>
@@ -228,10 +241,9 @@
   </div>
 
   <section id="about"><div class="wrap">
-    <div class="section-head"><div><div class="kicker">01 / ABOUT</div><h2>Analytical thinking. Practical outcomes.</h2></div><p>A blend of hands-on data experience, analytical projects and an interest in building useful technology for business teams.</p></div>
+    <div class="section-head about-section-head"><div><div class="kicker">01 / ABOUT</div><h2>Analytical thinking. Practical outcomes.</h2></div><div class="about-head-side"><p>A blend of hands-on data experience, analytical projects and an interest in building useful technology for business teams.</p><div class="skill-list"><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Python</span></div></div></div>
     <div class="about-grid">
       <p class="about-copy">My experience includes structuring and reviewing data, improving consistency and supporting reliable database records. Alongside that work, I build analytical projects using SQL, Python and BI tools, with a growing focus on AI-powered business applications and data integration.</p>
-      <div class="skill-list"><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Python</span></div>
     </div>
   </div></section>
 
@@ -418,7 +430,6 @@
     <div class="timeline"><div class="date">JUL 2026 · 15 HOURS</div><div><h3>Data Literacy Professional</h3><p>DataCamp · Completed 6 July 2026 · Certificate No. 888,303</p></div></div>
     <div class="timeline"><div class="date">JUL 2026 · 39 HOURS</div><div><h3>Associate Data Analyst in SQL</h3><p>DataCamp · Completed 5 July 2026 · Credential ID: 4715add59185305dd332f14f4a05da9d64c23a09</p></div></div>
     <div class="timeline"><div class="date">JUN 2026 · 50 HOURS</div><div><h3>Data Analyst in Power BI</h3><p>DataCamp · Completed 23 June 2026 · Credential ID: 3dda0eee890edd8bcd1260f4f2826c5e360b36a4</p></div></div>
-    <p class="small-note">Credential IDs are listed as supplied on the certificates and LinkedIn. DataCamp certificates display the recipient name “Nora Almutairi”; the Mayerfeld certificate displays “Norah Saad”.</p>
   </div></section>
 
   <section id="contact"><div class="wrap">
