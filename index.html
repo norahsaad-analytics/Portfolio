@@ -396,6 +396,59 @@
       }
       body #about .about-grid{margin-top:22px !important;padding-top:18px !important}
     }
+
+    /* About: title above, two balanced text columns below */
+    body #about .about-section-head{
+      display:block !important;
+      margin:0 0 28px !important;
+      padding:0 !important;
+      border:0 !important;
+    }
+    body #about .about-grid{
+      display:grid !important;
+      grid-template-columns:minmax(0,1.35fr) minmax(300px,.85fr) !important;
+      gap:clamp(28px,4vw,64px) !important;
+      align-items:start !important;
+      margin:0 !important;
+      padding:0 !important;
+      border:0 !important;
+    }
+    body #about .about-grid .about-copy{
+      max-width:none !important;
+      margin:0 !important;
+      padding:0 !important;
+      font-size:15px !important;
+      line-height:1.85 !important;
+    }
+    body #about .about-grid .about-head-side{
+      display:flex !important;
+      flex-direction:column !important;
+      align-items:flex-start !important;
+      justify-content:flex-start !important;
+      gap:15px !important;
+      width:100% !important;
+      min-width:0 !important;
+      margin:0 !important;
+      padding:0 !important;
+    }
+    body #about .about-grid .about-head-side > p{
+      width:100% !important;
+      max-width:none !important;
+      margin:0 !important;
+      font-size:15px !important;
+      line-height:1.85 !important;
+    }
+    body #about .about-grid .skill-list{
+      display:flex !important;
+      flex-wrap:wrap !important;
+      gap:8px !important;
+      width:100% !important;
+      margin:0 !important;
+    }
+    @media(max-width:760px){
+      body #about .about-grid{grid-template-columns:minmax(0,1fr) !important;gap:22px !important}
+      body #about .about-section-head{margin-bottom:22px !important}
+    }
 </style>
 </head>
 <body>
@@ -429,9 +482,12 @@
   </div>
 
   <section id="about"><div class="wrap">
-    <div class="section-head about-section-head"><div><div class="kicker">01 / ABOUT</div><h2>Analytical thinking. Practical outcomes.</h2></div><div class="about-head-side"><p>A blend of hands-on data experience, analytical projects and an interest in building useful technology for business teams.</p><div class="skill-list"><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Python</span></div></div></div>
+    <div class="about-section-head">
+      <div class="about-title"><div class="kicker">01 / ABOUT</div><h2>Analytical thinking. Practical outcomes.</h2></div>
+    </div>
     <div class="about-grid">
       <p class="about-copy">My experience includes structuring and reviewing data, improving consistency and supporting reliable database records. Alongside that work, I build analytical projects using SQL, Python and BI tools, with a growing focus on AI-powered business applications and data integration.</p>
+      <div class="about-head-side"><p>A blend of hands-on data experience, analytical projects and an interest in building useful technology for business teams.</p><div class="skill-list"><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">SQL</span><span class="chip">PostgreSQL</span><span class="chip">Python</span></div></div>
     </div>
   </div></section>
 
